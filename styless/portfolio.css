@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: ;
+}
+
+
+
+body{
+   background-color: rgb(247, 249, 250); 
+}
+
+.font-open-sans- {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  
+  font-variation-settings:
+    "wdth" 100;
+}
+header{
+    background-color:#ffb885 ;
+}
